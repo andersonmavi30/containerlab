@@ -252,3 +252,17 @@ GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
 ---
 
 > Build it. Automate it. Break it. Rebuild it.
+
+
+---
+
+## 🧭 Current repository scope
+
+Reproducible container-based network laboratories and Infrastructure as Code workflows using YAML topologies and network operating system containers.
+
+This README is kept aligned with the repository’s current implementation and documentation structure. Contributions, experiments and improvements should preserve reproducibility, security and clear operational intent.
+
+## ✍️ Author
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
