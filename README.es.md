@@ -253,3 +253,17 @@ GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
 ---
 
 > Build it. Automate it. Break it. Rebuild it.
+
+
+---
+
+## 🧭 Alcance actual del repositorio
+
+Laboratorios reproducibles de red basados en contenedores y flujos de Infrastructure as Code con topologías YAML y NOS en contenedores.
+
+Este README se mantiene alineado con la implementación y la estructura documental actual del repositorio. Las contribuciones, experimentos y mejoras deben conservar la reproducibilidad, la seguridad y una intención operativa clara.
+
+## ✍️ Autor
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
