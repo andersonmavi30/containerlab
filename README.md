@@ -241,21 +241,6 @@ These environments are intended for laboratory, learning and Network Automation 
 
 Always validate automation workflows before adapting them to production infrastructure.
 
-## 👨‍💻 Author
-
-**Anderson Martinez Virviescas**
-
-Network Administrator | Network Automation | NetDevOps | DevNet | Linux | Infrastructure Automation
-
-GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
-
----
-
-> Build it. Automate it. Break it. Rebuild it.
-
-
----
-
 ## 🧭 Current repository scope
 
 Reproducible container-based network laboratories and Infrastructure as Code workflows using YAML topologies and network operating system containers.
