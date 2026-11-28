@@ -242,21 +242,6 @@ Estos entornos están destinados a laboratorio, aprendizaje y desarrollo de Netw
 
 Valida siempre los flujos de automatización antes de adaptarlos a infraestructura productiva.
 
-## 👨‍💻 Autor
-
-**Anderson Martinez Virviescas**
-
-Network Administrator | Network Automation | NetDevOps | DevNet | Linux | Infrastructure Automation
-
-GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
-
----
-
-> Build it. Automate it. Break it. Rebuild it.
-
-
----
-
 ## 🧭 Alcance actual del repositorio
 
 Laboratorios reproducibles de red basados en contenedores y flujos de Infrastructure as Code con topologías YAML y NOS en contenedores.
